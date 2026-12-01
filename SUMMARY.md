@@ -64,7 +64,6 @@
   * [Капитолий](voennye-sooruzheniya/glavnye-zdaniya/kapitolii.md)
   * [Ратуша](voennye-sooruzheniya/glavnye-zdaniya/ratusha.md)
 * [Военный лагерь](voennye-sooruzheniya/voennyi-lager.md)
-* [Стена](voennye-sooruzheniya/stena.md)
 
 ## Военные башни и корабли
 
@@ -77,6 +76,7 @@
   * [Корабль разведчиков](voennye-bashni-i-korabli/korabli/korabl-razvedchikov.md)
   * [Корабль лучников](voennye-bashni-i-korabli/korabli/korabl-luchnikov.md)
   * [Корабль пушкарей](voennye-bashni-i-korabli/korabli/korabl-pushkarei.md)
+* [Улучшения башен](voennye-bashni-i-korabli/uluchsheniya-bashen.md)
 
 ## Основные сооружения
 
@@ -91,13 +91,16 @@
   * [Торговый пост](osnovnye-sooruzheniya/osobye-sooruzheniya/torgovyi-post.md)
   * [Торговая лодка](osnovnye-sooruzheniya/osobye-sooruzheniya/torgovaya-lodka.md)
   * [Ферма шелкопрядов](osnovnye-sooruzheniya/osobye-sooruzheniya/ferma-shelkopryadov.md)
+  * [Амбар](osnovnye-sooruzheniya/osobye-sooruzheniya/ambar.md)
+  * [Склад](osnovnye-sooruzheniya/osobye-sooruzheniya/sklad.md)
+  * [Производственный двор](osnovnye-sooruzheniya/osobye-sooruzheniya/proizvodstvennyi-dvor.md)
+  * [Торговая база](osnovnye-sooruzheniya/osobye-sooruzheniya/torgovaya-baza.md)
+  * [Центр управления](osnovnye-sooruzheniya/osobye-sooruzheniya/centr-upravleniya.md)
 * [Древний мир](osnovnye-sooruzheniya/drevnii-mir/README.md)
   * [Банк](osnovnye-sooruzheniya/drevnii-mir/bank.md)
   * [Бараки](osnovnye-sooruzheniya/drevnii-mir/baraki.md)
   * [Монумент](osnovnye-sooruzheniya/drevnii-mir/monument.md)
-  * [Склад](osnovnye-sooruzheniya/drevnii-mir/sklad.md)
 * [Античность](osnovnye-sooruzheniya/antichnost/README.md)
-  * [Амбар](osnovnye-sooruzheniya/antichnost/ambar.md)
   * [Бакалея](osnovnye-sooruzheniya/antichnost/bakaleya.md)
   * [Библиотека](osnovnye-sooruzheniya/antichnost/biblioteka.md)
   * [Верфь](osnovnye-sooruzheniya/antichnost/verf.md)
@@ -137,6 +140,7 @@
   * [Замок Нойшванштайн](chudesa-sveta/zamok-noishvanshtain.md)
   * [Статуя Зевса](chudesa-sveta/statuya-zevsa.md)
   * [Замок Химедзи](chudesa-sveta/zamok-khimedzi.md)
+  * [Мачу-Пикчу](chudesa-sveta/machu-pikchu.md)
 * [Национальные чудеса](nacionalnye-chudesa/README.md)
   * [Колизей](nacionalnye-chudesa/kolizei.md)
 
@@ -145,5 +149,8 @@
 * [Поселенец](yunity/poselenec.md)
 * [Шпион](yunity/shpion.md)
 * [Пушки](yunity/pushki.md)
+* [Захватчик](yunity/zakhvatchik.md)
+* [Инженер](yunity/inzhener.md)
 * [Тележка с едой](yunity/telezhka-s-edoi.md)
 * [Сапоги путешественника](yunity/sapogi-puteshestvennika.md)
+* [Юниты наций](yunity/yunity-nacii.md)
