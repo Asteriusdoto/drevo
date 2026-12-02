@@ -210,6 +210,7 @@ icon: meteor
 * Essential
 * ToggleSprint
 * No Telemetry
+* SimpleVoiceChat
 
 ## Строительство подставок
 
