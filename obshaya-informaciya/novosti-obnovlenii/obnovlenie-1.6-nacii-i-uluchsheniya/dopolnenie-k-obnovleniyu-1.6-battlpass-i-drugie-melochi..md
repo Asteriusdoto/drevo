@@ -190,6 +190,7 @@ icon: meteor
 * Zoomify
 * Bobby
 * Distant Horizons
+* Ресурс паки с гаммой, но без эффектов которые убирают слепоту
 
 **HUD и информация**
 
