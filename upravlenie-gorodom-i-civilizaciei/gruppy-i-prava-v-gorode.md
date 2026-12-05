@@ -35,6 +35,6 @@ icon: user-police-tie
 
 Название стандартных групп города:
 
-* Мэры - mayors
+* Assistants- советники
 
 <br>
