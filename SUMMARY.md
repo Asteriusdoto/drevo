@@ -82,6 +82,20 @@
 
 ## <i class="fa-building">:building:</i> Основные сооружения
 
+* [Здания наций](osnovnye-sooruzheniya/zdaniya-nacii/README.md)
+  * [Фактория](osnovnye-sooruzheniya/zdaniya-nacii/faktoriya.md)
+  * [Гробница](osnovnye-sooruzheniya/zdaniya-nacii/grobnica.md)
+  * [Пороховая мастерская](osnovnye-sooruzheniya/zdaniya-nacii/porokhovaya-masterskaya.md)
+  * [Плавучие сады](osnovnye-sooruzheniya/zdaniya-nacii/plavuchie-sady.md)
+  * [Панская конюшня](osnovnye-sooruzheniya/zdaniya-nacii/panskaya-konyushnya.md)
+  * [Шато](osnovnye-sooruzheniya/zdaniya-nacii/shato.md)
+  * [Акрополь](osnovnye-sooruzheniya/zdaniya-nacii/akropol.md)
+  * [Публичные бани](osnovnye-sooruzheniya/zdaniya-nacii/publichnye-bani.md)
+  * [Зиккурат](osnovnye-sooruzheniya/zdaniya-nacii/zikkurat.md)
+  * [Додзё](osnovnye-sooruzheniya/zdaniya-nacii/dodzyo.md)
+  * [Острог](osnovnye-sooruzheniya/zdaniya-nacii/ostrog.md)
+  * [Ганзейская контора](osnovnye-sooruzheniya/zdaniya-nacii/ganzeiskaya-kontora.md)
+  * [Ферма-терраса](osnovnye-sooruzheniya/zdaniya-nacii/ferma-terrasa.md)
 * [Особые сооружения](osnovnye-sooruzheniya/osobye-sooruzheniya/README.md)
   * [Дробилка](osnovnye-sooruzheniya/osobye-sooruzheniya/drobilka.md)
   * [Карьер](osnovnye-sooruzheniya/osobye-sooruzheniya/karer.md)
