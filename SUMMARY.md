@@ -3,7 +3,7 @@
 * [О сервере](README.md)
   * [Гайды](o-servere/gaidy.md)
 
-## Общая информация
+## <i class="fa-circle-question">:circle-question:</i> Общая информация
 
 * [Новости обновлений](obshaya-informaciya/novosti-obnovlenii/README.md)
   * [Обновление 1.5 - Новые фишки](obshaya-informaciya/novosti-obnovlenii/obnovlenie-1.5-novye-fishki.md)
@@ -12,6 +12,7 @@
   * [Обновление 1.3 - Чудесный ребаланс](obshaya-informaciya/novosti-obnovlenii/obnovlenie-1.3-chudesnyi-rebalans.md)
   * [Обновление 1.2 - Добро пожаловать в данж](obshaya-informaciya/novosti-obnovlenii/obnovlenie-1.2-dobro-pozhalovat-v-danzh.md)
   * [Обновление 1.1 - Мировой босс и переосмысление баланса](obshaya-informaciya/novosti-obnovlenii/obnovlenie-1.1-mirovoi-boss-i-pereosmyslenie-balansa.md)
+  * [Обновление 1.7 - Мелочи, но приятно](obshaya-informaciya/novosti-obnovlenii/obnovlenie-1.7-melochi-no-priyatno.md)
   * [Обновление 1.6 - Нации и улучшения](obshaya-informaciya/novosti-obnovlenii/obnovlenie-1.6-nacii-i-uluchsheniya/README.md)
     * [Дополнение к обновлению 1.6 Баттлпасс и другие мелочи.](obshaya-informaciya/novosti-obnovlenii/obnovlenie-1.6-nacii-i-uluchsheniya/dopolnenie-k-obnovleniyu-1.6-battlpass-i-drugie-melochi..md)
   * [Обновление 1.5 - Новая версия, чудеса и баланс.](obshaya-informaciya/novosti-obnovlenii/obnovlenie-1.5-novaya-versiya-chudesa-i-balans..md)
@@ -36,7 +37,7 @@
   * [Личные квесты](obshaya-informaciya/kvesty/lichnye-kvesty.md)
 * [Ресурс пак и мод на худы](obshaya-informaciya/resurs-pak-i-mod-na-khudy.md)
 
-## Основные характеристики
+## <i class="fa-block-quote">:block-quote:</i> Основные характеристики
 
 * [Счастье](osnovnye-kharakteristiki/schaste.md)
 * [Культура](osnovnye-kharakteristiki/kultura.md)
@@ -47,7 +48,7 @@
 * [Урожайность](osnovnye-kharakteristiki/urozhainost.md)
 * [Очки](osnovnye-kharakteristiki/ochki.md)
 
-## Управление городом и цивилизацией
+## <i class="fa-file-signature">:file-signature:</i> Управление городом и цивилизацией
 
 * [Дипломатия](upravlenie-gorodom-i-civilizaciei/diplomatiya/README.md)
   * [Война](upravlenie-gorodom-i-civilizaciei/diplomatiya/voina.md)
@@ -58,7 +59,7 @@
 * [Группы и права в городе](upravlenie-gorodom-i-civilizaciei/gruppy-i-prava-v-gorode.md)
 * [Команды](upravlenie-gorodom-i-civilizaciei/komandy.md)
 
-## Военные сооружения
+## <i class="fa-gopuram">:gopuram:</i> Военные сооружения
 
 * [Лагерь](voennye-sooruzheniya/lager.md)
 * [Главные здания](voennye-sooruzheniya/glavnye-zdaniya/README.md)
@@ -66,7 +67,7 @@
   * [Ратуша](voennye-sooruzheniya/glavnye-zdaniya/ratusha.md)
 * [Военный лагерь](voennye-sooruzheniya/voennyi-lager.md)
 
-## Военные башни и корабли
+## <i class="fa-skull-crossbones">:skull-crossbones:</i> Военные башни и корабли
 
 * [Башни](voennye-bashni-i-korabli/bashni/README.md)
   * [Башня разведчиков](voennye-bashni-i-korabli/bashni/bashnya-razvedchikov.md)
@@ -79,7 +80,7 @@
   * [Корабль пушкарей](voennye-bashni-i-korabli/korabli/korabl-pushkarei.md)
 * [Улучшения башен](voennye-bashni-i-korabli/uluchsheniya-bashen.md)
 
-## Основные сооружения
+## <i class="fa-building">:building:</i> Основные сооружения
 
 * [Особые сооружения](osnovnye-sooruzheniya/osobye-sooruzheniya/README.md)
   * [Дробилка](osnovnye-sooruzheniya/osobye-sooruzheniya/drobilka.md)
@@ -145,7 +146,7 @@
 * [Национальные чудеса](nacionalnye-chudesa/README.md)
   * [Колизей](nacionalnye-chudesa/kolizei.md)
 
-## ЮНИТЫ
+## <i class="fa-building-flag">:building-flag:</i> ЮНИТЫ
 
 * [Поселенец](yunity/poselenec.md)
 * [Шпион](yunity/shpion.md)
